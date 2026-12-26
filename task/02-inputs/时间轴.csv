@@ -1,0 +1,5 @@
+镜头,名称,起始秒,结束秒,缓动
+1,标题,0.0,1.4,easeOutCubic
+2,卖点,1.4,4.0,easeOutCubic
+3,规格与价格条,4.0,6.2,easeOutCubic
+4,行动号召,6.2,8.0,easeOutCubic

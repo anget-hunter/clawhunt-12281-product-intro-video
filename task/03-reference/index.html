@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>斟隙便携手冲杯 · 产品介绍动画（Visual Coding 代码生成视频 · 中等）</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #0B0E11; }
+  body {
+    color: #F5F1EA;
+    font: 14px/1.4 "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+  }
+  .wrap { width: 1280px; margin: 0 auto; padding: 16px 0; }
+  #stage {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    background: #101418;
+    box-shadow: 0 0 0 1px #26303A;
+  }
+  .controls { display: flex; align-items: center; gap: 14px; height: 44px; margin-top: 12px; }
+  #toggle {
+    flex: none;
+    width: 88px;
+    height: 36px;
+    border: 1px solid #FF7A3D;
+    border-radius: 18px;
+    background: transparent;
+    color: #FF7A3D;
+    font: inherit;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  #toggle:hover { background: rgba(255, 122, 61, 0.12); }
+  #seek { flex: 1; height: 36px; margin: 0; accent-color: #FF7A3D; cursor: pointer; }
+  #readout {
+    flex: none;
+    width: 240px;
+    text-align: right;
+    white-space: nowrap;
+    color: #9AA6B2;
+    font-variant-numeric: tabular-nums;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <canvas id="stage" width="1280" height="720" aria-label="斟隙便携手冲杯 8 秒产品介绍动画"></canvas>
+  <div class="controls">
+    <button id="toggle" type="button">播放</button>
+    <input id="seek" type="range" min="0" max="239" step="1" value="0" aria-label="时间轴">
+    <span id="readout">帧 0 / 239 · 0.00 s</span>
+  </div>
+</div>
+<script src="src/timeline-data.js"></script>
+<script src="src/scene.js"></script>
+</body>
+</html>
